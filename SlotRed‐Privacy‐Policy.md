@@ -1,4 +1,4 @@
-# Slotred Gizlilik Politikası
+# SlotRed Gizlilik Politikası
 
 ## Son Güncelleme Tarihi: 3 Mart 2024
 
