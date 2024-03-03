@@ -34,4 +34,4 @@
 
 **5.1.** Gizlilik Politikamız zaman zaman güncellenebilir. Güncellemeleri takip etmek sizin sorumluluğunuzdadır.
 
-_**Bu Gizlilik Politikası, Slotred'ın gizlilik uygulamalarını açıklar. Botumuzu kullanarak, bu politikayı kabul etmiş sayılırsınız. Sorularınız veya endişeleriniz varsa, lütfen**_ [iletisimspringles0@gmail.com](iletisimspringles0@gmail.com) adresinden bize ulaşın.
+_**Bu Gizlilik Politikası, Slotred'ın gizlilik uygulamalarını açıklar. Botumuzu kullanarak, bu politikayı kabul etmiş sayılırsınız. Sorularınız veya endişeleriniz varsa, lütfen**_ [iletisimspringles0@gmail.com](iletisimspringles0@gmail.com) _**adresinden bize ulaşın.**_
